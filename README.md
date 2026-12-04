@@ -1,15 +1,36 @@
-# Ascii-art-Output
+# ASCII Art Output
 
-Objectives
+A Go command-line exercise focused on writing generated ASCII-art output to a text file.
 
-    You must follow the same instructions as in the first subject while writing the result into a file.
+## Intended usage
+The exercise specification defines an output option:
+    go run . --output=result.txt "something" standard
 
-The file must be named by using the flag --output=<fileName.txt>, in which --output is the flag and <fileName.txt> is the file name which will contain the output.
+The output flag specifies the destination file. The program is also intended to support the standard text/banner arguments described in the exercise.
 
-    The flag must have exactly the same format as above, any other formats must return the following usage message:
+## Repository contents
+- main.go — Go program entry point.
+- banner/ — banner/font resources used by the program.
+- standard.txt, shadow.txt, thinkertoy.txt — text-art resources.
 
-Usage: go run . [OPTION] [STRING] [BANNER]
+## Requirements
+- Go installed.
 
-EX: go run . --output=<fileName.txt> something standard
+    go version
 
-If there are other ascii-art optional projects implemented, the program should accept other correctly formatted [OPTION] and/or [BANNER]. Additionally, the program must still be able to run with a single [STRING] argument.
+## Run
+    go run .
+
+For exact supported flags and argument validation, check the current implementation in main.go.
+
+## Concepts practised
+- File creation and writing
+- Command-line flags
+- Reading resource files
+- String formatting
+- Error handling
+
+## Author
+Prince Ofuru Solomon — https://github.com/So-Prince
+
+*Exercise documentation; verify the current CLI contract in the source before use.*
