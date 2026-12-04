@@ -4,24 +4,24 @@ A Go command-line exercise focused on writing generated ASCII-art output to a te
 
 ## Intended usage
 The exercise specification defines an output option:
-    go run . --output=result.txt "something" standard
 
-The output flag specifies the destination file. The program is also intended to support the standard text/banner arguments described in the exercise.
+    go run main.go --output=result.txt "something" standard
+
+The output flag specifies the destination file. The program also uses banner resources from the `banner/` directory.
 
 ## Repository contents
-- main.go — Go program entry point.
-- banner/ — banner/font resources used by the program.
-- standard.txt, shadow.txt, thinkertoy.txt — text-art resources.
+- `main.go` — Go program entry point and output logic.
+- `banner/` — banner/font resources used by the program.
+- `standard.txt`, `shadow.txt`, `thinkertoy.txt` — text-art resources stored in the banner directory.
 
 ## Requirements
 - Go installed.
-
-    go version
+- Run the program from the repository root so relative banner paths resolve.
 
 ## Run
-    go run .
+    go run main.go --output=result.txt "something" standard
 
-For exact supported flags and argument validation, check the current implementation in main.go.
+Check `main.go` for the exact argument order and supported flags.
 
 ## Concepts practised
 - File creation and writing
@@ -31,6 +31,6 @@ For exact supported flags and argument validation, check the current implementat
 - Error handling
 
 ## Author
-Prince Ofuru Solomon — https://github.com/So-Prince
+Prince Ofuru Solomon — [GitHub](https://github.com/So-Prince)
 
 *Exercise documentation; verify the current CLI contract in the source before use.*
